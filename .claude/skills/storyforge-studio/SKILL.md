@@ -156,7 +156,8 @@ in full** before doing the work; each one is a working method, not a summary.
 | Publishing & export | `references/publishing-export.md` |
 
 Templates for every document are in `templates/`. Use them so every Bible has a
-consistent, complete shape.
+consistent, complete shape. For a complete worked project showing the depth each
+Bible should reach, see `examples/the-lantern-fox/` at the repository root.
 
 ---
 
