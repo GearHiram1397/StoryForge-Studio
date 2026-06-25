@@ -53,7 +53,20 @@ Studio takes it from there.
   references/         # working methods, loaded on demand per pipeline stage
   templates/          # fill-in skeletons for every Bible/document
   scripts/            # workspace scaffolding + continuity linting
+examples/
+  the-lantern-fox/    # a complete worked project (see below)
 ```
+
+## See it in action
+
+[`examples/the-lantern-fox/`](examples/the-lantern-fox/) is a complete worked
+project — a 14-spread children's picture book driven through the entire pipeline:
+a locked character (with its three explored concepts), Visual DNA, style and
+color bibles, a camera guide, a continuity log tracking the lantern's flame
+states, and the climax shot rendered for **four image models that all inherit the
+same locked identity**. Start with its
+[`README`](examples/the-lantern-fox/README.md) and
+[`prompts/sp13-first-star.md`](examples/the-lantern-fox/prompts/sp13-first-star.md).
 
 Each project gets its own `storyforge/` workspace (scaffolded by
 `scripts/init_project.py`) where all Bibles are stored and version-controlled —
